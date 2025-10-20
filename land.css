@@ -1,0 +1,39 @@
+.col{
+    background-color: aqua;
+}
+body{
+    background-image: url("unnamed.jpg");
+    margin: 0%;
+    height: 100%;
+    padding: 0%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.container{
+    background-color: antiquewhite;
+    opacity: 0.9;
+    width: 70%;
+    height: 100%;
+}
+.col-1 bg-info text-decoration-none{
+    background-color: aqua;
+    text-decoration: none;
+}
+.email{
+    margin-left: 95px;
+}
+.register{
+    margin-top: 20%;
+    margin-bottom: 10%;
+}
+.login{
+    margin-left: 20px;
+    margin-top: 40px;
+}
+#register{
+    margin: 20px;
+}
+.pass{
+    margin-right: 40px;
+}
